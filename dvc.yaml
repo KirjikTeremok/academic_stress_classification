@@ -1,0 +1,35 @@
+stages:
+  data_load:
+    cmd: python dataloader.py
+    deps: 
+      - dataloader.py
+    outs:
+      - train.csv
+      - test.csv
+  
+  train_logreg:
+    cmd: python train_model_logregress.py
+    deps:
+       - train_model_logregress.py
+       - train.csv
+       - test.csv
+    outs:
+       - model_weights/logistic_model.pkl
+    
+  train_randomforest:
+    cmd: python train_model_randomforest.py
+    deps:
+       - train_model_randomforest.py
+       - train.csv
+       - test.csv
+    outs:
+       - model_weights/randomforest_model.pkl
+
+  train_catboost:
+    cmd: python train_model_catboost.py
+    deps:
+       - train_model_randomforest.py
+       - train.csv
+       - test.csv
+    outs:
+       - model_weights/catboost_model.pkl
