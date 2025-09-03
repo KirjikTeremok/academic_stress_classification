@@ -1,0 +1,15 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/279743987626425345/7bd127d5c8444947a205b7ae6ecec7c0/artifacts
+deleted_time: 1756838227576
+end_time: 1756837849820
+entry_point_name: ''
+experiment_id: '279743987626425345'
+lifecycle_stage: deleted
+run_id: 7bd127d5c8444947a205b7ae6ecec7c0
+run_name: salty-moose-327
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756837849788
+status: 4
+tags: []
+user_id: kiryusha

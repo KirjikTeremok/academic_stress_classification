@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/421442572850964836/58a6e177abee406f901c142d5688493a/artifacts
+end_time: 1756842258124
+entry_point_name: ''
+experiment_id: '421442572850964836'
+lifecycle_stage: active
+run_id: 58a6e177abee406f901c142d5688493a
+run_name: amazing-fish-825
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756842256126
+status: 3
+tags: []
+user_id: kiryusha

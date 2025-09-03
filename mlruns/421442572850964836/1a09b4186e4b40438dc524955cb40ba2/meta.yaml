@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/421442572850964836/1a09b4186e4b40438dc524955cb40ba2/artifacts
+end_time: 1756842866681
+entry_point_name: ''
+experiment_id: '421442572850964836'
+lifecycle_stage: active
+run_id: 1a09b4186e4b40438dc524955cb40ba2
+run_name: skittish-cat-512
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756842863896
+status: 3
+tags: []
+user_id: kiryusha

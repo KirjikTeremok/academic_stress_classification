@@ -1,0 +1,15 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/279743987626425345/f02f2dcda7be4ebaaca5cc56e6f362c9/artifacts
+deleted_time: 1756838227577
+end_time: 1756837864381
+entry_point_name: ''
+experiment_id: '279743987626425345'
+lifecycle_stage: deleted
+run_id: f02f2dcda7be4ebaaca5cc56e6f362c9
+run_name: placid-bird-376
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756837864327
+status: 4
+tags: []
+user_id: kiryusha

@@ -1,0 +1,22 @@
+artifact_path: file:///home/kiryusha/ml_hard_course/homework1/mlruns/279743987626425345/models/m-17ea457ed1754a86b5866b8f48911406/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.3.1
+model_id: m-17ea457ed1754a86b5866b8f48911406
+model_size_bytes: 361348
+model_uuid: m-17ea457ed1754a86b5866b8f48911406
+prompts: null
+run_id: 86f663ead71c4d8fbdd1be4d94aebd4f
+utc_time_created: '2025-09-02 19:41:56.883175'

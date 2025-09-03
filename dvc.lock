@@ -1,0 +1,78 @@
+schema: '2.0'
+stages:
+  data_load:
+    cmd: python dataloader.py
+    deps:
+    - path: dataloader.py
+      hash: md5
+      md5: 0f58accd8bb825e788d4381e5009a009
+      size: 1071
+    outs:
+    - path: test.csv
+      hash: md5
+      md5: 3bddbd22c7c25f2b62d3d027cf8c92b6
+      size: 1063
+    - path: train.csv
+      hash: md5
+      md5: 50ecf1e55db3295b455cb60a4c171db8
+      size: 3317
+  train_logreg:
+    cmd: python train_model_logregress.py
+    deps:
+    - path: test.csv
+      hash: md5
+      md5: 3bddbd22c7c25f2b62d3d027cf8c92b6
+      size: 1063
+    - path: train.csv
+      hash: md5
+      md5: 50ecf1e55db3295b455cb60a4c171db8
+      size: 3317
+    - path: train_model_logregress.py
+      hash: md5
+      md5: e152f984f8ca60bb66cdc5284cce79fd
+      size: 1441
+    outs:
+    - path: model_weights/logistic_model.pkl
+      hash: md5
+      md5: ec99bf3fbdb38f52b1c25f301887f020
+      size: 1478
+  train_randomforest:
+    cmd: python train_model_randomforest.py
+    deps:
+    - path: test.csv
+      hash: md5
+      md5: 3bddbd22c7c25f2b62d3d027cf8c92b6
+      size: 1063
+    - path: train.csv
+      hash: md5
+      md5: 50ecf1e55db3295b455cb60a4c171db8
+      size: 3317
+    - path: train_model_randomforest.py
+      hash: md5
+      md5: 3501ef4b6b042acc830fcddd3077d5d4
+      size: 1733
+    outs:
+    - path: model_weights/randomforest_model.pkl
+      hash: md5
+      md5: 362af58fdb6f8b36c5cec66b45605a8a
+      size: 700433
+  train_catboost:
+    cmd: python train_model_catboost.py
+    deps:
+    - path: test.csv
+      hash: md5
+      md5: 3bddbd22c7c25f2b62d3d027cf8c92b6
+      size: 1063
+    - path: train.csv
+      hash: md5
+      md5: 50ecf1e55db3295b455cb60a4c171db8
+      size: 3317
+    - path: train_model_randomforest.py
+      hash: md5
+      md5: 3501ef4b6b042acc830fcddd3077d5d4
+      size: 1733
+    outs:
+    - path: model_weights/catboost_model.pkl
+      hash: md5
+      md5: 7ab3d09eac639d5ff55b4c63b589adab
+      size: 939049

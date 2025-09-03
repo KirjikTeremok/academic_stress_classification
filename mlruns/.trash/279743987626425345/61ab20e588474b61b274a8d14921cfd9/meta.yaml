@@ -1,0 +1,15 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/279743987626425345/61ab20e588474b61b274a8d14921cfd9/artifacts
+deleted_time: 1756842803217
+end_time: 1756841833233
+entry_point_name: ''
+experiment_id: '279743987626425345'
+lifecycle_stage: deleted
+run_id: 61ab20e588474b61b274a8d14921cfd9
+run_name: lyrical-shrew-614
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756841833229
+status: 4
+tags: []
+user_id: kiryusha

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/123676777234874822/c027ad3301f44d168af36a00bff2b805/artifacts
+end_time: 1756842254457
+entry_point_name: ''
+experiment_id: '123676777234874822'
+lifecycle_stage: active
+run_id: c027ad3301f44d168af36a00bff2b805
+run_name: intelligent-ant-581
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756842252000
+status: 3
+tags: []
+user_id: kiryusha

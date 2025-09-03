@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/797465155979420749/61a6bf918b5d4d498afbb9b990d5ceb4/artifacts
+end_time: 1756842261590
+entry_point_name: ''
+experiment_id: '797465155979420749'
+lifecycle_stage: active
+run_id: 61a6bf918b5d4d498afbb9b990d5ceb4
+run_name: righteous-sloth-565
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756842259382
+status: 3
+tags: []
+user_id: kiryusha

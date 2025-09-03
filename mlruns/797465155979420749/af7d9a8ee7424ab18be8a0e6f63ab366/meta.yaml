@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kiryusha/ml_hard_course/homework1/mlruns/797465155979420749/af7d9a8ee7424ab18be8a0e6f63ab366/artifacts
+end_time: 1756842870796
+entry_point_name: ''
+experiment_id: '797465155979420749'
+lifecycle_stage: active
+run_id: af7d9a8ee7424ab18be8a0e6f63ab366
+run_name: merciful-squid-33
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756842868418
+status: 3
+tags: []
+user_id: kiryusha

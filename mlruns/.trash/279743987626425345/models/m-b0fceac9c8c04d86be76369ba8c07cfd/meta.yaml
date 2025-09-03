@@ -1,0 +1,10 @@
+artifact_location: file:///home/kiryusha/ml_hard_course/homework1/mlruns/279743987626425345/models/m-b0fceac9c8c04d86be76369ba8c07cfd/artifacts
+creation_timestamp: 1756842146738
+experiment_id: '279743987626425345'
+last_updated_timestamp: 1756842149010
+model_id: m-b0fceac9c8c04d86be76369ba8c07cfd
+model_type: null
+name: model
+source_run_id: 0a5746fbfd364fa58b7c083e6fab7aad
+status: 2
+status_message: null
